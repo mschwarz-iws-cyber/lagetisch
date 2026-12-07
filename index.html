@@ -1,11 +1,109 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lagetisch – Support</title><style>body{margin:0;font-family:-apple-system,Segoe UI,Arial,sans-serif;background:#ECEEF2;color:#222;line-height:1.55}header{background:#1F2024;color:#fff;padding:22px 20px;border-bottom:4px solid #C8102E}header .w{display:flex;gap:16px;align-items:center;max-width:760px;margin:auto}header img{width:64px;height:64px;border-radius:14px}header h1{margin:0;font-size:22px}header p{margin:2px 0 0;color:#bbb;font-size:14px}main{max-width:760px;margin:24px auto;background:#fff;border-radius:14px;padding:24px 28px;border:1px solid #DADDE3}h2{font-size:17px;margin:22px 0 6px}a{color:#C8102E}footer{max-width:760px;margin:0 auto 30px;font-size:13px;color:#666;padding:0 8px}nav a{margin-right:14px}</style></head><body><header><div class="w"><img src="icon.png" alt=""><div><h1>Lagetisch</h1><p>Planspiel nach den 4 Phasen</p></div></div></header><main>
-<h2>Support</h2>
-<p>Lagetisch ist ein Planspiel für die Feuerwehr-Ausbildung: Einsätze am Tisch oder mit Beamer üben, nach den 4 Phasen erkunden, Lageänderungen einspielen und auswerten.</p>
-<p>Fragen, Fehler oder Wünsche? Schreib eine E-Mail an <a href="mailto:m.schwarz-iws@freenet.de">m.schwarz-iws@freenet.de</a>. Bitte gib das Gerät (iPad, Mac oder Windows-PC) und die Version der App an.</p>
-<h2>Häufige Fragen</h2>
-<p><b>Was enthält die Gratisversion?</b><br>Ein Szenario in der Gruppenführer-Ansicht. Alle Szenarien, die Mannschafts- und Übungsleiter-Ansicht, Beamer, Rollen und Funk, Auswertung als PDF und eigene Lagen schaltest du mit dem einmaligen Kauf der Vollversion frei – kein Abo.</p>
-<p><b>Ich habe ein neues Gerät. Muss ich erneut kaufen?</b><br>Nein. Tippe im Fenster „Vollversion freischalten“ auf „Kauf wiederherstellen“ und melde dich mit derselben Apple-ID an.</p>
-<p><b>Werden meine Daten übertragen?</b><br>Nein. Übungen, Einstellungen und Fotos bleiben auf deinem Gerät. Siehe <a href="datenschutz.html">Datenschutz</a>.</p>
-<h2>Hinweis</h2>
-<p>Lagetisch ist eine Übungshilfe. Die App ersetzt keine Ausbildung nach den Feuerwehr-Dienstvorschriften und keine Einsatzanweisung. Maßgeblich sind die geltenden Vorschriften und örtlichen Regelungen.</p>
-</main><footer><nav><a href="index.html">Support</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></nav><p>© 2026 M. Schwarz. Alle Rechte vorbehalten.</p></footer></body></html>
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagetisch – Datenschutz &amp; Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&amp;family=Barlow+Condensed:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+/* Layout wie Countivo: schmale Lesespalte, Kopf mit App-Symbol, zwei Teile (Datenschutz, Support) mit Sprungmarken */
+:root{
+  --bg:#f6f4f4; --surface:#ffffff; --fg:#1f1b1c; --muted:#6a5f61; --line:#e6dadb;
+  --accent:#c8102e; --accent-soft:#fbe7ea; --signal:#ffb020;
+  --font-display:"Barlow Condensed","Arial Narrow",sans-serif;
+  --font-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#161011; --surface:#211819; --fg:#f3ecec; --muted:#b8a9ab; --line:#3a2c2e;
+  --accent:#ff6b7d; --accent-soft:#3a1d22; --signal:#ffb020; color-scheme:dark}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--font-body)}
+.wrap{max-width:760px;margin:0 auto;padding:32px 16px 64px;display:flex;flex-direction:column;gap:20px}
+header{display:flex;align-items:center;gap:16px}
+.mark{width:56px;height:56px;border-radius:14px;flex:none;overflow:hidden}
+.mark img{width:100%;height:100%;display:block}
+header small{display:block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1,h2{font-family:var(--font-display);font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:38px}
+h2{font-size:28px}
+h3{font-size:18px;margin:18px 0 4px}
+nav{display:flex;gap:8px;flex-wrap:wrap}
+nav a{padding:8px 14px;border-radius:999px;background:var(--surface);border:1px solid var(--line);color:var(--fg);text-decoration:none;font-weight:600;font-size:15px}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:6px}
+section p,section li{max-width:65ch}
+p{margin:4px 0}
+ul{margin:4px 0;padding-left:22px}
+li{margin:3px 0}
+a{color:var(--accent)}
+.key{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:10px;padding:12px 16px;font-weight:600}
+.addr{font-style:normal;line-height:1.5}
+dl{margin:0;display:grid;gap:12px}
+dt{font-weight:700}
+dd{margin:2px 0 0;color:var(--muted)}
+footer{color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true"><img src="icon.png" alt=""></span>
+    <div><small>Planspiel für die Feuerwehr · iPad und Mac · Marc Schwarz</small><h1>Lagetisch</h1></div>
+  </header>
+  <nav aria-label="Inhalt"><a href="#datenschutz">Datenschutzerklärung</a><a href="#support">Support &amp; Hilfe</a></nav>
+
+  <section id="datenschutz" aria-labelledby="h-ds">
+    <h2 id="h-ds">Datenschutzerklärung</h2>
+    <p class="key">Kurz gesagt: Die App erhebt keine personenbezogenen Daten. Alles, was Sie eingeben, bleibt auf Ihrem Gerät.</p>
+
+    <h3>Verantwortlicher</h3>
+    <address class="addr">Marc Schwarz<br>Im Hofacker 7a<br>56220 Urmitz<br>E-Mail: <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a></address>
+
+    <h3>Welche Daten die App verarbeitet</h3>
+    <p>Übungen, Protokolle, Rollen und Trupps, eigene Lagen, Fotos, das Wappen Ihrer Feuerwehr und Einstellungen werden ausschließlich lokal auf Ihrem Gerät gespeichert. Der Anbieter der App hat darauf keinen Zugriff. Die App hat keine Server, kein Benutzerkonto, keine Analyse- oder Werbedienste und setzt keine Cookies.</p>
+
+    <h3>Berechtigungen</h3>
+    <ul>
+      <li><b>Fotos</b>: nur zum Auswählen eigener Lagebilder oder eines Wappens. Die App erhält nur die Bilder, die Sie auswählen.</li>
+      <li><b>Dateien</b>: nur wenn Sie selbst eine Datei zum Import auswählen.</li>
+    </ul>
+    <p>Sie können jede Berechtigung in den Einstellungen Ihres Geräts jederzeit entziehen.</p>
+
+    <h3>Export und Weitergabe</h3>
+    <p>PDF-Protokolle entstehen nur, wenn Sie das auslösen. Sie wählen über das Teilen-Menü selbst, wohin eine Datei geht (z. B. Dateien-App, E-Mail). Liegt der gewählte Speicherort in iCloud Drive, gelten dafür die Bedingungen von Apple.</p>
+
+    <h3>App Store</h3>
+    <p>Beim Laden der App aus dem App Store verarbeitet Apple Daten wie Ihre Apple-ID und den Kaufvorgang. Darauf hat der Anbieter keinen Einfluss. Details: <a href="https://www.apple.com/de/legal/privacy/">Datenschutzrichtlinie von Apple</a>.</p>
+    <p>Die Vollversion wird als In-App-Kauf über Apple abgewickelt. Die App erfährt dabei nur, ob die Vollversion gekauft wurde – Zahlungs- und Kontodaten verarbeitet allein Apple.</p>
+
+    <h3>Löschen</h3>
+    <p>Wenn Sie die App löschen, werden alle in der App gespeicherten Daten entfernt. PDF-Dateien, die Sie selbst weitergegeben oder abgelegt haben, löschen Sie dort selbst.</p>
+
+    <h3>Ihre Rechte</h3>
+    <p>Sie haben nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung und Widerspruch sowie das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Da der Anbieter keine Daten von Ihnen erhält, liegen ihm in der Regel keine Daten zu Ihrer Person vor. Fragen richten Sie an die oben genannte Adresse.</p>
+    <p>Stand: Dezember 2026</p>
+  </section>
+
+  <section id="support" aria-labelledby="h-su">
+    <h2 id="h-su">Support &amp; Hilfe</h2>
+    <p>Fragen, Fehler oder Wünsche? Schreiben Sie an <a href="mailto:marc.schwarz@mail.de">marc.schwarz@mail.de</a>. Bitte nennen Sie die App-Version (Seitenleiste, Abschnitt „Rechte“) und Ihr Gerät.</p>
+    <dl>
+      <dt>Was kann die Gratisversion?</dt>
+      <dd>Ein Szenario (Wohnungsbrand 1. OG – Person vermisst) in der Gruppenführer-Ansicht – Alarm, Erkundung in 4 Phasen, Fahrzeuge und Personal setzen und Lageänderungen sind voll nutzbar. Die Vollversion (einmaliger Kauf, kein Abo) schaltet alle Szenarien, die Mannschafts- und Übungsleiter-Ansicht mit Rückmeldungen, Beamer und Präsentation, Rollen, Trupps und Funk, Auswertung als PDF sowie eigene Lagen frei.</dd>
+      <dt>Ich habe ein neues Gerät – wie bekomme ich die Vollversion wieder?</dt>
+      <dd>Mit derselben Apple-ID anmelden, dann im Fenster „Vollversion freischalten“ auf „Kauf wiederherstellen“ tippen. Der Kauf wird nicht erneut berechnet.</dd>
+      <dt>Wie zeige ich die Übung auf dem Beamer?</dt>
+      <dd>iPad: Beamer per Kabel oder Adapter anschließen – er zeigt automatisch nur die Gruppenansicht ohne Lösungen. Mac: im Menü „Beamer-Fenster öffnen“ und das Fenster auf den Beamer ziehen. Ohne zweiten Bildschirm: „Präsentation“.</dd>
+      <dt>Wie trage ich meine Feuerwehr ein?</dt>
+      <dd>Unter Einstellungen Namen, Einheit, Ort, Gewässer und Wappen eintragen. Ort und Gewässer erscheinen dann in den Lagetexten.</dd>
+      <dt>Ersetzt die App die Ausbildung?</dt>
+      <dd>Nein. Lagetisch ist eine Übungshilfe. Maßgeblich sind die Feuerwehr-Dienstvorschriften und die örtlichen Regelungen. Die Phasen folgen dem Flyer „Führungsvorgang“ der LFKA Rheinland-Pfalz.</dd>
+    </dl>
+  </section>
+
+  <footer>Lagetisch – Planspiel nach den 4 Phasen · Marc Schwarz, Urmitz</footer>
+</div>
+</body></html>
